@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Random Name Generator 2.0</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="container">
+
+        <!-- NAVIGATION -->
+
+        <header class="navbar">
+
+            <div class="logo">
+                RANDOM<span>LY.</span>
+            </div>
+
+            <div class="nav-label">
+                <span class="status-dot"></span>
+                RANDOMIZER STUDIO
+            </div>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    ✦ THE POWER OF RANDOMNESS
+                </div>
+
+                <h1>
+                    Let chance
+                    <span>make the choice.</span>
+                </h1>
+
+                <p>
+                    Add your names, set your numbers,
+                    and discover who gets picked.
+                    Simple, exciting, and completely random.
+                </p>
+
+                <div class="hero-tags">
+                    <span>✦ Fast selection</span>
+                    <span>✦ No duplicates</span>
+                    <span>✦ Easy to use</span>
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="art-card">
+                    <span class="sparkle">✦</span>
+                    <span class="art-number">01</span>
+                    <div class="art-symbol">✳</div>
+                    <span class="art-caption">YOUR NEXT PICK</span>
+                </div>
+
+                <div class="floating-card floating-top">
+                    ✦ RANDOM
+                </div>
+
+                <div class="floating-card floating-bottom">
+                    100% FUN
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAIN DASHBOARD -->
+
+        <section class="dashboard">
+
+            <!-- LEFT: NAME INPUT -->
+
+            <div class="panel input-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="step">STEP 01</span>
+                        <h2>Add your names</h2>
+                    </div>
+
+                    <span class="panel-icon">✎</span>
+
+                </div>
+
+                <p class="panel-description">
+                    Enter each name on a separate line.
+                </p>
+
+                <textarea id="namesInput"
+                    placeholder="Enter your names here...&#10;&#10;Theo&#10;Marco&#10;Alex&#10;Jamie"></textarea>
+
+                <div class="input-tip">
+                    <span>✦</span>
+                    One name per line works best.
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: SETTINGS -->
+
+            <div class="panel settings-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <span class="step">STEP 02</span>
+                        <h2>Configure your draw</h2>
+                    </div>
+
+                    <span class="panel-icon">⚙</span>
+
+                </div>
+
+                <p class="panel-description">
+                    How many names should be selected?
+                </p>
+
+                <label for="amountInput">
+                    NUMBER OF RESULTS
+                </label>
+
+                <input type="number" id="amountInput" min="1" value="1">
+
+                <div class="selection-note">
+                    <span>✦</span>
+                    Each name can only be selected once.
+                </div>
+
+                <button id="generateBtn">
+                    GENERATE NAMES
+                    <span>↗</span>
+                </button>
+
+                <p id="message" class="message"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTS -->
+
+        <section class="results-panel">
+
+            <div class="results-header">
+
+                <div>
+                    <span class="step">STEP 03</span>
+                    <h2>Your lucky picks</h2>
+                </div>
+
+                <div class="result-badge">
+                    ✦ RESULTS
+                </div>
+
+            </div>
+
+            <div id="results" class="results">
+
+                <div class="empty">
+                    <div class="empty-symbol">✳</div>
+                    <h3>Waiting for your picks...</h3>
+                    <p>Your randomly selected names will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div class="footer-logo">
+                RANDOMLY<span>.</span>
+            </div>
+
+            <p>POWERED BY PYTHON + FLASK</p>
+
+            <p>VERSION 2.0 · 2026</p>
+
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
